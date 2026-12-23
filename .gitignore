@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.env
+.DS_Store
+Thumbs.db
+.vs/
+
+# Downloaded source data and private ratings
+/data/raw/ml-latest-small/
+/data/raw/my_letterboxd/*
+!/data/raw/my_letterboxd/.gitkeep
+/data/raw/cache/
+/data/processed/*
+!/data/processed/.gitkeep

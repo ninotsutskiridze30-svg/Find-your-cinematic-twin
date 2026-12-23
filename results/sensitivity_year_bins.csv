@@ -1,0 +1,4 @@
+year_bin_width,mean_absolute_similarity_change,my_top1_unchanged,my_top1_twin_id
+3,0.022334893765239335,True,U0285
+5,9.368235263448104e-18,True,U0285
+10,0.022784913009918577,True,U0285
