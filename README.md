@@ -42,7 +42,7 @@ For Command Prompt, use `set TMDB_API_KEY=your-api-key` in the same window that 
 python code/run_all.py
 ```
 
-The first run downloads MovieLens and retrieves/cache-misses TMDB metadata and available posters. Network speed and the size of your Letterboxd export affect the elapsed time; the request limiter and local cache are intended to keep a typical laptop run below ten minutes. TMDB requests retry transient connection/5xx errors with bounded backoff, and preparation logs progress counts without printing titles or user IDs. If a run stops on a network error, rerun the same command: successful TMDB responses and posters are cached on disk, so completed requests are reused rather than fetched again. All stochastic steps use seed 42.
+Measured runtime on the project laptop was **386 seconds (6 min 26 sec) with a populated cache**. A cold-start run was **not verified under ten minutes**: an earlier attempt spent 1,060 seconds in data preparation before failing on a transient TMDB connection error. TMDB requests now retry transient connection/5xx errors with bounded backoff, but a successful cold-start total has not yet been measured. Network speed and the size of your Letterboxd export affect the elapsed time. Preparation logs anonymous progress counts without printing titles or user IDs. If a run stops on a network error, rerun the same command: successful TMDB responses and posters are cached on disk, so completed requests are reused rather than fetched again. All stochastic steps use seed 42.
 
 Unit tests for Sobel edge density and similarity weighting:
 
